@@ -4,17 +4,288 @@
 <script data-tna-base="github-project">(function(){var b=location.hostname.toLowerCase()==="motaharehtoraby-ux.github.io"?"/tadbir-nirooye-ati/":"/";document.write("<base href=\""+b+"\">")})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="رضایت‌نامه‌های کارفرمایان و گواهینامه‌های صلاحیت شرکت تدبیر نیروی آتی.">
+<meta name="description" content="گواهینامه صلاحیت خدمات مشاور و رضایت‌نامه‌های کارفرمایان شرکت تدبیر نیروی آتی.">
 <meta name="theme-color" content="#373737">
-<meta property="og:type" content="website"><meta property="og:title" content="رضایت‌نامه و رتبه | تدبیر نیروی آتی"><meta property="og:description" content="رضایت‌نامه‌های کارفرمایان و گواهینامه‌های صلاحیت شرکت تدبیر نیروی آتی."><meta property="og:image" content="images/certificate-consultant-public.png">
+<link rel="canonical" href="https://tadbirnirooyeati.com/rankings/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="رضایت‌نامه و رتبه | تدبیر نیروی آتی">
+<meta property="og:description" content="گواهینامه صلاحیت و رضایت‌نامه‌های کارفرمایان شرکت تدبیر نیروی آتی.">
+<meta property="og:image" content="images/rankings/certificate-consultant-preview.jpg">
 <title>رضایت‌نامه و رتبه | تدبیر نیروی آتی</title>
 <link rel="icon" href="images/company-logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+
+<style>
+/* ==========================================================
+   بخش ۱ — استایل هدر (بنر «اعتبار حاصل تجربه است»)
+   همان قانون‌های قبلی style.css است که حالا به کلاس rk-page
+   وصل شده و بدون تغییر ظاهر، فقط به همین صفحه اثر می‌گذارد.
+   ========================================================== */
+/* Rankings banner: same visual system as the other inner pages */
+body:has(.rk-page) .pagehead{height:500px!important;min-height:500px!important;padding:0!important;display:flex!important;align-items:center!important;background:linear-gradient(135deg,#f7f5ed 0%,#eeeadd 100%)!important;border-bottom:1px solid #dedacb!important;box-shadow:none!important}
+body:has(.rk-page) .pagehead .rankings-banner-wrap{position:relative!important;display:grid!important;grid-template-columns:1fr 1fr!important;gap:36px!important;align-items:center!important;direction:ltr!important;width:min(1180px,calc(100% - 48px))!important;margin:auto!important}
+body:has(.rk-page) .rankings-banner-copy{direction:rtl!important;max-width:440px!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:13px!important;position:relative!important;z-index:4!important}
+body:has(.rk-page) .rankings-banner-kicker{color:#958000!important;font:700 10px "JetBrains Mono",monospace!important;letter-spacing:.1em!important;direction:ltr!important}
+body:has(.rk-page) .rankings-banner-copy h1{color:#343834!important;font-size:clamp(38px,5vw,64px)!important;line-height:1.3!important;letter-spacing:-.05em!important;margin:0!important;text-align:right!important}
+body:has(.rk-page) .rankings-banner-copy h1 em{color:#b19500!important;font-style:normal!important}
+body:has(.rk-page) .rankings-banner-copy p{color:#6d726b!important;max-width:410px!important;font-size:13px!important;line-height:2!important;margin:0!important;text-align:right!important}
+body:has(.rk-page) .rankings-banner-cta{display:inline-flex!important;align-items:center!important;gap:14px!important;margin-top:8px!important;padding:13px 21px!important;border-radius:999px!important;background:#d5aa00!important;color:#343834!important;font-weight:800!important;font-size:12px!important;text-decoration:none!important}
+body:has(.rk-page) .rankings-banner-cta b{font-size:18px!important}
+body:has(.rk-page) .rankings-banner-visual{position:relative!important;min-height:350px!important;direction:ltr!important}
+body:has(.rk-page) .rankings-orbit{position:absolute!important;width:330px!important;height:330px!important;right:14%!important;top:0!important;border:1px solid rgba(149,128,0,.18)!important;border-radius:50%!important}
+body:has(.rk-page) .rankings-orbit:after{content:""!important;position:absolute!important;inset:32px!important;border:1px solid rgba(101,117,108,.2)!important;border-radius:50%!important}
+body:has(.rk-page) .rankings-document{position:absolute!important;z-index:2!important;right:16%!important;top:31px!important;width:min(64%,365px)!important;padding:10px 10px 12px!important;background:#fff!important;border:1px solid #e2ddca!important;border-radius:22px!important;box-shadow:0 20px 35px rgba(55,55,55,.14),8px 8px 0 rgba(213,170,0,.75)!important;transform:rotate(3deg)!important}
+body:has(.rk-page) .rankings-document img{display:block!important;width:100%!important;height:215px!important;object-fit:cover!important;object-position:center!important;border-radius:15px!important}
+body:has(.rk-page) .rankings-document figcaption{color:#414740!important;font-size:10px!important;padding-top:7px!important;text-align:right!important}
+body:has(.rk-page) .rankings-badge{position:absolute!important;z-index:3!important;width:104px!important;height:104px!important;padding:8px!important;display:grid!important;place-content:center!important;gap:5px!important;text-align:center!important;background:#fff!important;border:1px solid #e2ddca!important;border-radius:22px!important;box-shadow:0 14px 27px rgba(55,55,55,.1)!important}
+body:has(.rk-page) .rankings-badge strong{color:#b19500!important;font:800 20px "JetBrains Mono",monospace!important}
+body:has(.rk-page) .rankings-badge span{color:#414740!important;font-size:11px!important}
+body:has(.rk-page) .rankings-badge-one{right:1%!important;top:27px!important;transform:rotate(6deg)!important}
+body:has(.rk-page) .rankings-badge-two{left:5%!important;bottom:26px!important;transform:rotate(-6deg)!important}
+body:has(.rk-page) .rankings-badge-three{right:39%!important;bottom:0!important;transform:rotate(3deg)!important}
+body:has(.rk-page) .rankings-center{position:absolute!important;z-index:4!important;right:37%!important;top:157px!important;width:142px!important;height:104px!important;border-radius:28px!important;background:#353b37!important;color:#fff!important;display:grid!important;place-content:center!important;text-align:center!important;box-shadow:0 20px 35px rgba(55,55,55,.18)!important;border:5px solid #f4d748!important}
+body:has(.rk-page) .rankings-center strong{color:#fddd02!important;font:800 17px "JetBrains Mono",monospace!important}
+body:has(.rk-page) .rankings-center span{color:#d8ddd4!important;font-size:9px!important;margin-top:7px!important}
+body:has(.rk-page) .rankings-path{position:absolute!important;height:1px!important;border-top:1px dashed rgba(253,221,2,.72)!important;transform-origin:left center!important;z-index:1!important}
+body:has(.rk-page) .rankings-path-one{width:145px!important;left:12%!important;top:164px!important;transform:rotate(-18deg)!important}
+body:has(.rk-page) .rankings-path-two{width:125px!important;right:6%!important;top:230px!important;transform:rotate(18deg)!important}
+@media(max-width:900px){
+body:has(.rk-page) .pagehead .rankings-banner-wrap{grid-template-columns:1fr!important;gap:20px!important}
+body:has(.rk-page) .rankings-banner-copy, body:has(.rk-page) .rankings-banner-visual{grid-column:1!important}
+}
+@media(max-width:600px){
+body:has(.rk-page) .pagehead{height:560px!important;min-height:560px!important;padding:34px 0!important;display:block!important}
+body:has(.rk-page) .pagehead .rankings-banner-wrap{display:block!important;width:min(100% - 36px,1180px)!important}
+body:has(.rk-page) .rankings-banner-copy h1{font-size:37px!important}
+body:has(.rk-page) .rankings-banner-visual{min-height:285px!important;transform:scale(.9)!important;transform-origin:top center!important;margin-bottom:-28px!important}
+body:has(.rk-page) .rankings-orbit{width:245px!important;height:245px!important;right:11%!important}
+body:has(.rk-page) .rankings-document{right:15%!important;top:20px!important;width:70%!important}
+body:has(.rk-page) .rankings-document img{height:165px!important}
+body:has(.rk-page) .rankings-badge{width:84px!important;height:86px!important}
+body:has(.rk-page) .rankings-badge-one{right:0!important;top:22px!important}
+body:has(.rk-page) .rankings-badge-two{left:3%!important;bottom:0!important}
+body:has(.rk-page) .rankings-badge-three{right:36%!important;bottom:-8px!important}
+}
+body:has(.rk-page) .rankings-banner-kicker, body:has(.rk-page) .rankings-badge strong{display:none!important}
+body:has(.rk-page) .rankings-document figcaption{display:none!important}
+body:has(.rk-page) .pagehead .wrap:after{display:none!important}
+@media(max-width:600px){
+body:has(.rk-page) .pagehead{height:auto!important;min-height:0!important}
+body:has(.rk-page) .rankings-banner-visual{width:100%!important;min-height:360px!important;margin:16px 0 0!important;transform:none!important}
+body:has(.rk-page) .rankings-badge-three{right:2%!important;left:auto!important;bottom:0!important}
+}
+
+/* ==========================================================
+   بخش ۲ — استایل بدنه صفحه (همه کلاس‌ها با پیشوند rk-)
+   ========================================================== */
+.rk-page{
+  --rk-ink:#373737;
+  --rk-deep:#292929;
+  --rk-gold:#FDDD02;
+  --rk-gold-dark:#d4aa00;
+  --rk-bg:#f7f7f5;
+  --rk-tint:#efefec;
+  --rk-line:#deded9;
+  --rk-muted:#5f5f5f;
+  background:var(--rk-bg);
+  color:var(--rk-ink);
+  font-family:Vazirmatn,sans-serif;
+}
+.rk-page *{box-sizing:border-box}
+
+.rk-band{padding:92px 0}
+.rk-band.is-tint{background:var(--rk-tint)}
+.rk-band-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);
+  gap:64px;
+  align-items:center;
+}
+
+/* ---------- متن ---------- */
+.rk-text{min-width:0}
+.rk-text h2{
+  margin:0 0 14px;
+  font-size:clamp(24px,2.7vw,33px);
+  font-weight:800;
+  line-height:1.55;
+  color:var(--rk-ink);
+}
+.rk-text > p{
+  margin:0;
+  max-width:54ch;
+  font-size:15.5px;
+  line-height:2.1;
+  color:var(--rk-muted);
+}
+.rk-facts{margin:24px 0 0;border-top:1px solid var(--rk-line)}
+.rk-facts div{
+  display:flex;gap:16px;
+  padding:12px 0;
+  border-bottom:1px solid var(--rk-line);
+}
+.rk-facts dt{flex:0 0 104px;margin:0;font-size:13px;line-height:2;color:var(--rk-muted)}
+.rk-facts dd{flex:1;min-width:0;margin:0;font-size:14.5px;line-height:2;font-weight:700;color:var(--rk-ink)}
+
+.rk-btn{
+  display:inline-flex;align-items:center;gap:10px;
+  margin-top:28px;
+  min-height:46px;padding:0 24px;
+  border:0;border-radius:8px;
+  background:var(--rk-ink);color:#fff;
+  font:700 14px/1 Vazirmatn,sans-serif;
+  cursor:pointer;text-decoration:none;
+  transition:background-color .2s,color .2s;
+}
+.rk-btn:hover{background:var(--rk-gold);color:var(--rk-ink)}
+.rk-btn svg{width:18px;height:18px;flex:none}
+
+/* ---------- قاب سندها ---------- */
+.rk-rail-wrap{min-width:0}
+.rk-rail{
+  display:flex;
+  justify-content:safe center;
+  gap:44px;
+  margin:0;padding:22px 22px 8px;
+  list-style:none;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  scrollbar-width:none;
+}
+.rk-rail::-webkit-scrollbar{display:none}
+.rk-item{
+  flex:0 0 min(300px,46%);
+  margin:0;
+  scroll-snap-align:center;
+}
+.rk-rail.is-single .rk-item{flex-basis:min(340px,70%)}
+
+.rk-card{position:relative;isolation:isolate}
+.rk-card::before{
+  content:"";
+  position:absolute;z-index:-1;
+  inset:14px 14px -14px -14px;
+  border:3px solid var(--rk-gold);
+  border-radius:18px;
+}
+.rk-doc{
+  display:block;position:relative;
+  padding:8px;
+  background:#fff;
+  border:1px solid var(--rk-line);
+  border-radius:14px;
+  box-shadow:0 16px 36px rgba(41,41,41,.14);
+  cursor:zoom-in;
+  color:inherit;text-decoration:none;
+}
+.rk-doc img{display:block;width:100%;height:auto;border-radius:8px}
+.rk-zoom{
+  position:absolute;top:18px;left:18px;
+  width:38px;height:38px;border-radius:50%;
+  display:grid;place-items:center;
+  background:rgba(55,55,55,.92);color:#fff;
+  transition:background-color .2s,color .2s;
+}
+.rk-zoom svg{width:18px;height:18px}
+.rk-doc:hover .rk-zoom{background:var(--rk-gold);color:var(--rk-ink)}
+.rk-item figcaption{
+  margin:30px 0 0;
+  text-align:center;
+  font-size:13.5px;line-height:1.8;
+  color:var(--rk-muted);
+}
+
+/* نقطه‌های اسلاید (فقط وقتی قاب‌ها کنار هم جا نشوند) */
+.rk-dots{display:none;justify-content:center;gap:2px;margin-top:10px}
+.rk-dots.is-on{display:flex}
+.rk-dots button{
+  width:26px;height:26px;padding:0;border:0;background:none;cursor:pointer;
+  display:grid;place-items:center;
+}
+.rk-dots button::after{
+  content:"";width:10px;height:10px;border-radius:99px;
+  background:#c4c4bd;
+  transition:width .2s,background-color .2s;
+}
+.rk-dots button[aria-current="true"]::after{width:26px;background:var(--rk-ink)}
+
+.rk-page a:focus-visible,.rk-page button:focus-visible{outline:3px solid var(--rk-ink);outline-offset:3px}
+
+/* ---------- نمای بزرگ‌شده ---------- */
+.rk-dialog{
+  position:fixed;inset:0;
+  width:100%;height:100%;max-width:none;max-height:none;
+  margin:0;padding:0;border:0;
+  background:rgba(41,41,41,.97);color:#fff;
+  font-family:Vazirmatn,sans-serif;
+}
+.rk-dialog::backdrop{background:rgba(41,41,41,.9)}
+.rk-stage{
+  width:100%;height:100%;
+  display:flex;overflow:auto;
+  padding:64px 72px 64px;
+  overscroll-behavior:contain;
+}
+.rk-stage img{
+  display:block;margin:auto;
+  width:auto;height:auto;
+  max-width:100%;max-height:calc(100vh - 128px);
+  background:#fff;cursor:zoom-in;
+}
+.rk-stage img.is-zoomed{max-width:none;max-height:none;width:min(1600px,1500px);cursor:zoom-out}
+.rk-ctl{
+  position:fixed;z-index:2;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-width:44px;min-height:44px;padding:0 14px;
+  border:2px solid #fff;border-radius:8px;
+  background:var(--rk-deep,#292929);color:#fff;
+  font:700 14px/1 Vazirmatn,sans-serif;cursor:pointer;
+}
+.rk-ctl:hover{background:#fff;color:#292929}
+.rk-ctl svg{width:18px;height:18px}
+.rk-close{top:12px;inset-inline-end:12px}
+.rk-prev,.rk-next{top:50%;transform:translateY(-50%);padding:0}
+.rk-prev{inset-inline-start:12px}
+.rk-next{inset-inline-end:12px}
+.rk-dcap{
+  position:fixed;bottom:12px;left:50%;transform:translateX(-50%);
+  max-width:calc(100% - 32px);
+  padding:7px 16px;border-radius:999px;
+  background:rgba(0,0,0,.6);color:#ececE7;
+  font-size:13px;line-height:1.7;text-align:center;pointer-events:none;
+}
+.rk-dialog button:focus-visible{outline:3px solid #FDDD02;outline-offset:3px}
+body:has(.rk-dialog[open]){overflow:hidden}
+
+@media (prefers-reduced-motion:no-preference){
+  .rk-dialog[open]{animation:rk-fade .18s ease-out}
+  @keyframes rk-fade{from{opacity:0}to{opacity:1}}
+}
+
+/* ---------- واکنش‌گرا ---------- */
+@media (max-width:960px){
+  .rk-band{padding:64px 0}
+  .rk-band-grid{grid-template-columns:1fr;gap:40px}
+  .rk-rail{justify-content:flex-start;gap:36px;padding-inline:20px}
+  .rk-item{flex-basis:min(280px,76%)}
+  .rk-rail.is-single{justify-content:safe center}
+  .rk-rail.is-single .rk-item{flex-basis:min(300px,76%)}
+  .rk-stage{padding:64px 12px 64px}
+}
+@media (max-width:520px){
+  .rk-facts div{flex-direction:column;gap:0;padding:10px 0}
+  .rk-facts dt{flex:none}
+  .rk-btn{width:100%;justify-content:center}
+  .rk-prev,.rk-next{top:auto;bottom:56px;transform:none}
+}
+</style>
 </head>
 <body>
+
+<!-- منو: محتوا را site.js پر می‌کند؛ این نسخه فقط برای زمانی است که جاوااسکریپت بارگذاری نشود -->
 <nav class="nav">
   <div class="wrap">
     <a href="./" class="brand">
@@ -22,107 +293,312 @@
       <span>تدبیر نیروی آتی</span>
     </a>
     <div class="navlinks" id="site-navigation">
-      <a href="./" class="">خانه</a>
-<a href="about/" class="">درباره ما</a>
-<a href="fields/" class="">زمینه‌های فعالیت</a>
-<a href="equipment/" class="">تجهیزات</a>
-<a href="products/" class="">محصولات</a>
-<a href="projects/" class="">پروژه‌ها</a>
-<a href="clients/" class="">کارفرمایان</a>
-<a href="rankings/" class="active">رضایت‌نامه و رتبه</a>
-<a href="contact/" class="">تماس</a>
-
+      <a href="./">خانه</a>
+      <a href="about/">درباره ما</a>
+      <a href="fields/">زمینه‌های فعالیت</a>
+      <a href="equipment/">تجهیزات</a>
+      <a href="products/">محصولات</a>
+      <a href="projects/">پروژه‌ها</a>
+      <a href="clients/">کارفرمایان</a>
+      <a href="rankings/" class="active">رتبه‌ها</a>
+      <a href="contact/">تماس</a>
     </div>
     <button class="nav-toggle" type="button" aria-label="باز کردن منوی سایت" aria-expanded="false" aria-controls="site-navigation">
       <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
   </div>
 </nav>
-<header class="pagehead">
-  <div class="hero-grid"></div>
-  <div class="wrap">
-    <h1>رضایت‌نامه و رتبه</h1>
-    <p>گواهی‌های حسن انجام کار کارفرمایان و صلاحیت‌های حرفه‌ای مهندسین مشاور تدبیر نیروی آتی.</p>
-  </div>
-</header>
 
-<section>
-  <div class="wrap">
-    <div class="certificate-layout">
-      <div class="certificate-copy">
-        <span class="sec-eyebrow">CERTIFICATE</span>
-        <h2>گواهینامه صلاحیت خدمات مشاور</h2>
-        <p>گواهینامه صلاحیت خدمات مشاور شرکت تدبیر نیروی آتی صادره از سازمان مدیریت و برنامه‌ریزی استان اصفهان.</p>
-        <p class="certificate-note">برای مشاهده جزئیات، تصویر گواهینامه را انتخاب کنید.</p>
-        <a class="btn btn-primary" href="images/certificate-consultant-public.png" target="_blank" rel="noopener">مشاهده تصویر گواهینامه</a>
+<main class="rk-page">
+
+  <!-- هدر: بدون تغییر نسبت به قبل -->
+  <header class="pagehead">
+    <div class="hero-grid"></div>
+    <div class="wrap rankings-banner-wrap">
+      <div class="rankings-banner-copy">
+        <span class="rankings-banner-kicker">TNA / OFFICIAL RECORD</span>
+        <h1>اعتبار<br><em>حاصل تجربه است</em></h1>
+        <p>رضایت‌نامه‌های کارفرمایان و گواهی‌های صلاحیت شرکت؛ نشانه‌ای از توان تخصصی و تجربه اجرایی.</p>
+        <a class="rankings-banner-cta" href="rankings/#rk-docs">مشاهده رضایت‌نامه‌ها <b>←</b></a>
       </div>
-      <figure class="certificate-frame">
-        <a href="images/certificate-consultant-public.png" target="_blank" rel="noopener">
-          <img src="images/certificate-consultant-public.png" alt="گواهینامه صلاحیت خدمات مشاور شرکت تدبیر نیروی آتی" loading="eager">
-        </a>
-        <figcaption>گواهینامه صلاحیت خدمات مشاور</figcaption>
-      </figure>
+      <div class="rankings-banner-visual">
+        <div class="rankings-orbit"></div>
+        <div class="rankings-path rankings-path-one"></div>
+        <div class="rankings-path rankings-path-two"></div>
+        <figure class="rankings-document"><img src="images/rankings-minimal.jpg" alt="تصویر مینیمال سند و اعتبار"><figcaption>اعتبار حرفه‌ای و تجربه اجرایی</figcaption></figure>
+        <div class="rankings-badge rankings-badge-one"><strong>01</strong><span>صلاحیت</span></div>
+        <div class="rankings-badge rankings-badge-two"><strong>02</strong><span>اعتماد</span></div>
+        <div class="rankings-badge rankings-badge-three"><strong>03</strong><span>تجربه</span></div>
+        <div class="rankings-center"><strong>RANKING</strong><span>تخصص · تجربه · اعتبار</span></div>
+      </div>
     </div>
+  </header>
+
+  <div id="rk-docs">
+
+    <!--
+      برای اضافه کردن یک گروه جدید (گواهینامه یا رضایت‌نامه تازه):
+      کل بلوک <div class="rk-band"> ... </div> را کپی کنید و زیر آخرین بلوک بچسبانید.
+      بعد عنوان، متن، مشخصات و عکس‌ها را عوض کنید.
+      - عکس‌ها داخل <ul class="rk-rail"> هستند؛ هر <li class="rk-item"> یک عکس است.
+      - مقدار data-group را برای هر گروه یکتا بگذارید (مثلاً g4).
+      - برای گروهی که فقط یک عکس دارد، به ul کلاس is-single اضافه کنید.
+      - یکی در میان کلاس is-tint را بگذارید تا پس‌زمینه‌ها یکی در میان رنگ عوض کنند.
+    -->
+
+    <!-- ۱) گواهینامه صلاحیت -->
+    <div class="rk-band is-tint">
+      <div class="wrap rk-band-grid">
+        <div class="rk-text">
+          <h2>گواهینامه صلاحیت خدمات مشاور</h2>
+          <p>گواهینامه صلاحیت خدمات مشاور شرکت تدبیر نیروی آتی، صادر شده از سازمان مدیریت و برنامه‌ریزی استان اصفهان؛ تأییدی رسمی بر صلاحیت شرکت برای انجام خدمات مشاوره.</p>
+          <dl class="rk-facts">
+            <div><dt>صادرکننده</dt><dd>سازمان مدیریت و برنامه‌ریزی استان اصفهان</dd></div>
+            <div><dt>تاریخ صدور</dt><dd><bdi>۱۴۰۳/۱۲/۲۴</bdi></dd></div>
+            <div><dt>اعتبار</dt><dd>حداکثر تا <bdi>۱۴۰۷/۰۲/۳۱</bdi></dd></div>
+          </dl>
+          <button class="rk-btn" type="button" data-rk-group="g1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            مشاهده در اندازه کامل
+          </button>
+        </div>
+        <div class="rk-rail-wrap">
+          <ul class="rk-rail is-single" aria-label="تصویر گواهینامه صلاحیت خدمات مشاور">
+            <li class="rk-item">
+              <figure style="margin:0">
+                <div class="rk-card">
+                  <a class="rk-doc" href="images/rankings/certificate-consultant.jpg" data-group="g1" data-caption="گواهینامه صلاحیت خدمات مشاور" aria-haspopup="dialog" aria-label="مشاهده گواهینامه صلاحیت خدمات مشاور در اندازه کامل">
+                    <img src="images/rankings/certificate-consultant-preview.jpg" width="700" height="1018" loading="lazy" alt="گواهینامه صلاحیت خدمات مشاور شرکت تدبیر نیروی آتی">
+                    <span class="rk-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+                  </a>
+                </div>
+                <figcaption>گواهینامه صلاحیت خدمات مشاور</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ۲) رضایت‌نامه شرکت برق منطقه‌ای اصفهان -->
+    <div class="rk-band">
+      <div class="wrap rk-band-grid">
+        <div class="rk-text">
+          <h2>رضایت‌نامه شرکت برق منطقه‌ای اصفهان</h2>
+          <p>واحد GIS شرکت برق منطقه‌ای اصفهان (وزارت نیرو) از عملکرد شرکت تدبیر نیروی آتی در انجام و رعایت برنامه زمان‌بندی قراردادهای برداشت و به‌روزرسانی اطلاعات مکانی و توصیفی خطوط، در امور مرکز و امور غرب، رضایت خود را اعلام کرده است.</p>
+          <dl class="rk-facts">
+            <div><dt>کارفرما</dt><dd>شرکت برق منطقه‌ای اصفهان</dd></div>
+            <div><dt>موضوع</dt><dd>برداشت و به‌روزرسانی اطلاعات مکانی و توصیفی خطوط</dd></div>
+            <div><dt>امور مرکز</dt><dd><bdi>۱۴۰۲/۰۴/۲۴</bdi> تا <bdi>۱۴۰۳/۰۵/۳۰</bdi></dd></div>
+            <div><dt>امور غرب</dt><dd>از <bdi>۱۴۰۵/۰۵/۲۶</bdi></dd></div>
+          </dl>
+          <button class="rk-btn" type="button" data-rk-group="g2">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            مشاهده رضایت‌نامه‌ها
+          </button>
+        </div>
+        <div class="rk-rail-wrap">
+          <ul class="rk-rail" aria-label="رضایت‌نامه‌های شرکت برق منطقه‌ای اصفهان">
+            <li class="rk-item">
+              <figure style="margin:0">
+                <div class="rk-card">
+                  <a class="rk-doc" href="images/rankings/erec-markaz.jpg" data-group="g2" data-caption="رضایت‌نامه شرکت برق منطقه‌ای اصفهان، امور مرکز (نامه ۱۴۰۵/۰۸/۱۳)" aria-haspopup="dialog" aria-label="مشاهده رضایت‌نامه امور مرکز در اندازه کامل">
+                    <img src="images/rankings/erec-markaz-preview.jpg" width="700" height="995" loading="lazy" alt="رضایت‌نامه شرکت برق منطقه‌ای اصفهان برای امور مرکز">
+                    <span class="rk-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+                  </a>
+                </div>
+                <figcaption>امور مرکز · نامه <bdi>۱۴۰۵/۰۸/۱۳</bdi></figcaption>
+              </figure>
+            </li>
+            <li class="rk-item">
+              <figure style="margin:0">
+                <div class="rk-card">
+                  <a class="rk-doc" href="images/rankings/erec-gharb.jpg" data-group="g2" data-caption="رضایت‌نامه شرکت برق منطقه‌ای اصفهان، امور غرب (نامه ۱۴۰۵/۰۸/۱۶)" aria-haspopup="dialog" aria-label="مشاهده رضایت‌نامه امور غرب در اندازه کامل">
+                    <img src="images/rankings/erec-gharb-preview.jpg" width="700" height="977" loading="lazy" alt="رضایت‌نامه شرکت برق منطقه‌ای اصفهان برای امور غرب">
+                    <span class="rk-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+                  </a>
+                </div>
+                <figcaption>امور غرب · نامه <bdi>۱۴۰۵/۰۸/۱۶</bdi></figcaption>
+              </figure>
+            </li>
+          </ul>
+          <div class="rk-dots" aria-label="انتخاب رضایت‌نامه"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ۳) گواهی حسن انجام کار دانشگاه فرهنگیان -->
+    <div class="rk-band is-tint">
+      <div class="wrap rk-band-grid">
+        <div class="rk-text">
+          <h2>گواهی حسن انجام کار دانشگاه فرهنگیان اصفهان</h2>
+          <p>سرپرست دانشگاه فرهنگیان اصفهان گواهی کرده است که کلیه تعهدات شرکت تدبیر نیروی آتی در قراردادهای تهیه نقشه‌های ازبیلت و جمع‌آوری و ثبت اطلاعات پردیس‌ها و مراکز دانشگاه، به نحو احسن انجام شده و مورد تأیید است.</p>
+          <dl class="rk-facts">
+            <div><dt>کارفرما</dt><dd>دانشگاه فرهنگیان اصفهان</dd></div>
+            <div><dt>موضوع</dt><dd>تهیه نقشه‌های ازبیلت و ثبت اطلاعات پردیس‌ها و مراکز</dd></div>
+            <div><dt>قراردادها</dt><dd><bdi>۱۴۰۴/۰۵/۰۷</bdi> و <bdi>۱۴۰۵/۰۳/۱۲</bdi></dd></div>
+            <div><dt>تاریخ نامه‌ها</dt><dd><bdi>۱۴۰۵/۰۸/۱۳</bdi></dd></div>
+          </dl>
+          <button class="rk-btn" type="button" data-rk-group="g3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            مشاهده گواهی‌ها
+          </button>
+        </div>
+        <div class="rk-rail-wrap">
+          <ul class="rk-rail" aria-label="گواهی‌های دانشگاه فرهنگیان اصفهان">
+            <li class="rk-item">
+              <figure style="margin:0">
+                <div class="rk-card">
+                  <a class="rk-doc" href="images/rankings/farhangian-1404.jpg" data-group="g3" data-caption="گواهی حسن انجام کار دانشگاه فرهنگیان اصفهان، قرارداد ۱۴۰۴/۰۵/۰۷" aria-haspopup="dialog" aria-label="مشاهده گواهی قرارداد ۱۴۰۴ در اندازه کامل">
+                    <img src="images/rankings/farhangian-1404-preview.jpg" width="700" height="973" loading="lazy" alt="گواهی حسن انجام کار دانشگاه فرهنگیان اصفهان برای قرارداد سال ۱۴۰۴">
+                    <span class="rk-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+                  </a>
+                </div>
+                <figcaption>قرارداد <bdi>۱۴۰۴/۰۵/۰۷</bdi></figcaption>
+              </figure>
+            </li>
+            <li class="rk-item">
+              <figure style="margin:0">
+                <div class="rk-card">
+                  <a class="rk-doc" href="images/rankings/farhangian-1405.jpg" data-group="g3" data-caption="گواهی حسن انجام کار دانشگاه فرهنگیان اصفهان، قرارداد ۱۴۰۵/۰۳/۱۲" aria-haspopup="dialog" aria-label="مشاهده گواهی قرارداد ۱۴۰۵ در اندازه کامل">
+                    <img src="images/rankings/farhangian-1405-preview.jpg" width="700" height="988" loading="lazy" alt="گواهی حسن انجام کار دانشگاه فرهنگیان اصفهان برای قرارداد سال ۱۴۰۵">
+                    <span class="rk-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+                  </a>
+                </div>
+                <figcaption>قرارداد <bdi>۱۴۰۵/۰۳/۱۲</bdi></figcaption>
+              </figure>
+            </li>
+          </ul>
+          <div class="rk-dots" aria-label="انتخاب گواهی"></div>
+        </div>
+      </div>
+    </div>
+
   </div>
-</section>
-<section class="testimonial-section" aria-labelledby="testimonial-heading">
-  <div class="wrap">
-    <div class="testimonial-heading">
-      <span class="sec-eyebrow">CLIENT TESTIMONIALS</span>
-      <h2 id="testimonial-heading">رضایت‌نامه‌های کارفرمایان</h2>
-      <p>نمونه‌هایی از گواهی‌های حسن انجام کار صادرشده برای پروژه‌های شرکت. اطلاعات شخصی، شماره‌ها و راه‌های تماس از تصاویر پوشانده شده‌اند.</p>
-    </div>
-    <div class="testimonial-grid">
-      <figure class="testimonial-card">
-        <a href="images/testimonial-farhangian-1.png" target="_blank" rel="noopener"><img src="images/testimonial-farhangian-1.png" alt="گواهی حسن انجام کار صادرشده از دانشگاه فرهنگیان اصفهان، نسخه اول" loading="lazy"></a>
-        <figcaption><strong>دانشگاه فرهنگیان اصفهان</strong><span>گواهی حسن انجام کار</span></figcaption>
-      </figure>
-      <figure class="testimonial-card">
-        <a href="images/testimonial-farhangian-2.png" target="_blank" rel="noopener"><img src="images/testimonial-farhangian-2.png" alt="گواهی حسن انجام کار صادرشده از دانشگاه فرهنگیان اصفهان، نسخه دوم" loading="lazy"></a>
-        <figcaption><strong>دانشگاه فرهنگیان اصفهان</strong><span>گواهی حسن انجام کار</span></figcaption>
-      </figure>
-      <figure class="testimonial-card">
-        <a href="images/testimonial-electricity-1.png" target="_blank" rel="noopener"><img src="images/testimonial-electricity-1.png" alt="رضایت‌نامه شرکت برق منطقه‌ای اصفهان، نسخه اول" loading="lazy"></a>
-        <figcaption><strong>شرکت برق منطقه‌ای اصفهان</strong><span>رضایت‌نامه اجرای خدمات</span></figcaption>
-      </figure>
-      <figure class="testimonial-card">
-        <a href="images/testimonial-electricity-2.png" target="_blank" rel="noopener"><img src="images/testimonial-electricity-2.png" alt="رضایت‌نامه شرکت برق منطقه‌ای اصفهان، نسخه دوم" loading="lazy"></a>
-        <figcaption><strong>شرکت برق منطقه‌ای اصفهان</strong><span>رضایت‌نامه اجرای خدمات</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
+</main>
+
+<!-- نمای بزرگ‌شده -->
+<dialog class="rk-dialog" id="rk-dialog" aria-label="مشاهده سند در اندازه کامل">
+  <button class="rk-ctl rk-close" type="button" data-rk-close>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    بستن
+  </button>
+  <button class="rk-ctl rk-prev" type="button" aria-label="سند قبلی">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <button class="rk-ctl rk-next" type="button" aria-label="سند بعدی">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <div class="rk-stage"><img alt=""></div>
+  <div class="rk-dcap" aria-live="polite"></div>
+</dialog>
+
 <footer>
   <div class="wrap">
     <p>© مهندسین مشاور تدبیر نیروی آتی</p>
     <span class="mono">SURVEYING · GIS · HYDROGRAPHY · CADASTRE</span>
   </div>
 </footer>
-<script>
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('show'); } });
-  }, {threshold:0.15});
-  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
-</script>
+
 <script src="site.js" defer></script>
 <script>
-(function(){
-  var hero=document.querySelector('body:has(.certificate-layout) .pagehead');
-  if(!hero)return;
-  var wrap=hero.querySelector('.wrap');
-  if(!wrap)return;
-  wrap.classList.add('rankings-banner-wrap');
-  var copy=document.createElement('div');
-  copy.className='rankings-banner-copy';
-  copy.innerHTML='<span class="rankings-banner-kicker">TNA / OFFICIAL RECORD</span><h1>اعتبار<br><em>حاصل تجربه است</em></h1><p>رضایت‌نامه‌های کارفرمایان و گواهی‌های صلاحیت شرکت؛ نشانه‌ای از توان تخصصی و تجربه اجرایی.</p><a class="rankings-banner-cta" href="rankings/#testimonial-heading">مشاهده رضایت‌نامه‌ها <b>←</b></a>';
-  var visual=document.createElement('div');
-  visual.className='rankings-banner-visual';
-  visual.innerHTML='<div class="rankings-orbit"></div><div class="rankings-path rankings-path-one"></div><div class="rankings-path rankings-path-two"></div><figure class="rankings-document"><img src="images/rankings-minimal.jpg" alt="تصویر مینیمال سند و اعتبار"><figcaption>اعتبار حرفه‌ای و تجربه اجرایی</figcaption></figure><div class="rankings-badge rankings-badge-one"><strong>01</strong><span>صلاحیت</span></div><div class="rankings-badge rankings-badge-two"><strong>02</strong><span>اعتماد</span></div><div class="rankings-badge rankings-badge-three"><strong>03</strong><span>تجربه</span></div><div class="rankings-center"><strong>RANKING</strong><span>تخصص · تجربه · اعتبار</span></div>';
-  wrap.replaceChildren(copy,visual);
-  var section=document.querySelector('.certificate-layout');
-  if(section)section.closest('section').id='certificate-section';
-}());
+(function () {
+  /* ---------- نقطه‌های اسلاید برای موبایل ---------- */
+  document.querySelectorAll('.rk-rail-wrap').forEach(function (wrap) {
+    var rail = wrap.querySelector('.rk-rail');
+    var dots = wrap.querySelector('.rk-dots');
+    if (!rail || !dots) return;
+    var items = rail.querySelectorAll('.rk-item');
+    if (items.length < 2) return;
+
+    items.forEach(function (item, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'سند ' + (i + 1).toLocaleString('fa-IR'));
+      b.addEventListener('click', function () {
+        item.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      });
+      dots.appendChild(b);
+    });
+    var buttons = dots.querySelectorAll('button');
+
+    function setActive(i) {
+      buttons.forEach(function (b, k) { b.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+    }
+    function check() {
+      dots.classList.toggle('is-on', rail.scrollWidth > rail.clientWidth + 4);
+    }
+    setActive(0); check();
+    window.addEventListener('resize', check);
+
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting && e.intersectionRatio >= 0.6) {
+            setActive(Array.prototype.indexOf.call(items, e.target));
+          }
+        });
+      }, { root: rail, threshold: [0.6] });
+      items.forEach(function (it) { io.observe(it); });
+    }
+  });
+
+  /* ---------- نمای بزرگ‌شده ---------- */
+  var dlg = document.getElementById('rk-dialog');
+  if (!dlg || typeof dlg.showModal !== 'function') return; /* مرورگر قدیمی: لینک‌ها خودشان تصویر را در صفحه جدید باز می‌کنند */
+
+  var img = dlg.querySelector('.rk-stage img');
+  var stage = dlg.querySelector('.rk-stage');
+  var cap = dlg.querySelector('.rk-dcap');
+  var prev = dlg.querySelector('.rk-prev');
+  var next = dlg.querySelector('.rk-next');
+  var list = [], pos = 0;
+
+  function show(i) {
+    pos = (i + list.length) % list.length;
+    var a = list[pos];
+    img.src = a.getAttribute('href');
+    img.alt = (a.querySelector('img') || {}).alt || '';
+    img.classList.remove('is-zoomed');
+    stage.scrollTo(0, 0);
+    var n = list.length > 1 ? ' · ' + (pos + 1).toLocaleString('fa-IR') + ' از ' + list.length.toLocaleString('fa-IR') : '';
+    cap.textContent = (a.getAttribute('data-caption') || '') + n;
+    prev.hidden = next.hidden = list.length < 2;
+  }
+  function open(group, index) {
+    list = Array.prototype.slice.call(document.querySelectorAll('.rk-doc[data-group="' + group + '"]'));
+    if (!list.length) return;
+    show(index || 0);
+    dlg.showModal();
+  }
+
+  document.querySelectorAll('.rk-doc').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var g = a.getAttribute('data-group');
+      var all = document.querySelectorAll('.rk-doc[data-group="' + g + '"]');
+      open(g, Array.prototype.indexOf.call(all, a));
+    });
+  });
+  document.querySelectorAll('[data-rk-group]').forEach(function (b) {
+    b.addEventListener('click', function () { open(b.getAttribute('data-rk-group'), 0); });
+  });
+
+  /* در صفحه راست‌به‌چپ، «قبلی» سمت راست و «بعدی» سمت چپ است */
+  prev.addEventListener('click', function () { show(pos - 1); });
+  next.addEventListener('click', function () { show(pos + 1); });
+  dlg.addEventListener('keydown', function (e) {
+    if (list.length < 2) return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); show(pos - 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); show(pos + 1); }
+  });
+  dlg.addEventListener('click', function (e) {
+    if (e.target === img) { img.classList.toggle('is-zoomed'); return; }
+    if (e.target.closest('.rk-prev,.rk-next')) return;
+    dlg.close();
+  });
+  dlg.addEventListener('close', function () { img.removeAttribute('src'); });
+})();
 </script>
 </body>
 </html>
-
