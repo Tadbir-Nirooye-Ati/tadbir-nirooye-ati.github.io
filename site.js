@@ -12,8 +12,9 @@
       ['products', 'products/', 'محصولات'],
       ['projects', 'projects/', 'پروژه‌ها'],
       ['clients', 'clients/', 'کارفرمایان'],
-      ['rankings', 'rankings/', 'رتبه‌ها']
-    ];
+      ['rankings', 'rankings/', 'رتبه‌ها'],
+      ['fehrest-baha', 'fehrest-baha/', 'فهرست بها']
+];
     var nav = document.querySelector('.nav');
     if (nav) {
       nav.innerHTML = '<div class="wrap nav-inner">' +
